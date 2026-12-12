@@ -85,7 +85,7 @@
         <dependency>
             <groupId>com.cloudbees</groupId>
             <artifactId>groovy-cps</artifactId>
-            <version>3996.va_f5c1799f978</version>
+            <version>4403.4405.va_b_cdb_b_d0b_89f</version>
         </dependency>
     </dependencies>
 
